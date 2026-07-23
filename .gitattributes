@@ -1,0 +1,14 @@
+* text=auto
+
+*.cpp text
+*.hpp text
+*.h text
+*.c text
+*.cmake text
+CMakeLists.txt text
+*.md text
+
+*.png binary
+*.bmp binary
+*.wav binary
+*.nes binary
